@@ -15,7 +15,7 @@
 - Statistics and Probability and Statistical Programming
 - Web Development (Basic - HTML, CSS, JS)
 
-- Blender (Modelling, Shading, Scripting, Geometry nodes, UV Unwrapping, Compositing, Physics)
+- Blender
 - German
 
 
