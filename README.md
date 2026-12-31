@@ -1,33 +1,25 @@
-## Hi there 👋
-## I am Samarth Goyal
+## Hi, I'm Samarth Goyal 👋
 
-## Skills
-- Natural Language Processing
-- Machine Learning
-- Deep Learning
-- Search Algorithms and Logic
-- Database Management Systems (SQL)
-- Operating Systems and COA (RISCV)
-- Data Analysis (Pandas) and Visualization (Matplotlib, Seaborn, Plotly)
-  
-- Python and C Programming
-- Data Structures and Algorithms
-- Statistics and Probability and Statistical Programming
-- Web Development (Basic - HTML, CSS, JS)
+Data Science & AI student at IIT Bhilai, interested in **NLP, machine learning and research**.
 
-- Blender
-- German
+### Projects
+| Project | What it is | Stack |
+|---|---|---|
+| [Post-Editing LLM Text Toward Personal Voice](#) | Replicated a published style-personalisation result; RoBERTa classifier with macro-F1 0.89 on unseen writers | Python, HuggingFace, LUAR |
+| [BREACHZERO](https://github.com/Priyanshu-2308/BREACHZERO) | DistilBERT prompt-injection detector for LLM apps (I built the data pipeline) | Python, Transformers |
+| [Vision-Based Object Detection Robot Car](#) | Raspberry Pi 5 car with YOLO detection and hand-gesture driving | Python, YOLO, OpenCV, MediaPipe |
+| [University Schedule Planner](#) | CP-SAT timetabling for 280 sessions with 0 violations, plus a Flask web app | Python, OR-Tools, Flask |
+| [CPU Scheduling Simulator](https://github.com/samarthgoyal787/CPU_Scheduler) | FCFS, SJF with burst prediction, adaptive Round Robin and Priority with aging | C |
 
+### Skills
+- **Languages:** Python, C, SQL
+- **ML & NLP:** Transformers (RoBERTa, DistilBERT), scikit-learn, computer vision (YOLO, OpenCV)
+- **Data:** pandas, NumPy, Matplotlib, Seaborn, Plotly, statistical testing
+- **CS:** Data structures & algorithms, operating systems, DBMS, constraint programming
+- **Tools:** Git, Linux (WSL), Make
 
-## Projects I have done - 
-- Vision Based Object Detection Robot Car
-- Post-Editing LLM Text Toward Personal Voice
-- University Schedule Planner
-- CPU Scheduling Simulator
-
-
-Feel free to talk to me. About AI, ML, Python, German, etc.
-I could also make the conversation interesting by talking about fictional worlds and scenes I am creating.
+### Outside code
+3D modelling and animation in Blender, learning German, and building fictional worlds. Happy to talk about any of these, or AI and ML.
 
 <!--
 **MasterSam192/samarthgoyal787** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
