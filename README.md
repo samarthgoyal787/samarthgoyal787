@@ -26,8 +26,8 @@
 - CPU Scheduling Simulator
 
 
-## Feel free to talk to me. About AI, ML, Python, German, etc.
-## I could also make the conversation interesting by talking about fictional worlds and scenes I am creating.
+Feel free to talk to me. About AI, ML, Python, German, etc.
+I could also make the conversation interesting by talking about fictional worlds and scenes I am creating.
 
 <!--
 **MasterSam192/samarthgoyal787** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
