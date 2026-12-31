@@ -5,7 +5,7 @@ Data Science & AI student at IIT Bhilai, interested in **NLP, machine learning a
 ### Projects
 | Project | What it is | Stack |
 |---|---|---|
-| [Post-Editing LLM Text Toward Personal Voice](#) | Replicated a published style-personalisation result; RoBERTa classifier with macro-F1 0.89 on unseen writers | Python, HuggingFace, LUAR |
+| [Post-Editing LLM Text Toward Personal Voice](https://github.com/harshitaagrawalIT123/MLProject) | Replicated a published style-personalisation result; RoBERTa classifier with macro-F1 0.89 on unseen writers | Python, HuggingFace, LUAR |
 | [BREACHZERO](https://github.com/Priyanshu-2308/BREACHZERO) | DistilBERT prompt-injection detector for LLM apps (I built the data pipeline) | Python, Transformers |
 | [Vision-Based Object Detection Robot Car](#) | Raspberry Pi 5 car with YOLO detection and hand-gesture driving | Python, YOLO, OpenCV, MediaPipe |
 | [University Schedule Planner](#) | CP-SAT timetabling for 280 sessions with 0 violations, plus a Flask web app | Python, OR-Tools, Flask |
